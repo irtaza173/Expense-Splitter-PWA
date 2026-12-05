@@ -1,0 +1,17 @@
+{
+  "$schema_note": "Read by irtaza-portfolio.vercel.app. Delete this file to hide the project there.",
+  "show": true,
+  "order": 4,
+  "title": "Splitly",
+  "subtitle": "Expense splitter PWA",
+  "description": "Split trip and flat expenses equally, by exact amounts or by shares, then settle up in the fewest payments. Installable, works offline, PKR and USD.",
+  "tags": [
+    "React 19",
+    "PWA",
+    "TypeScript",
+    "Unit tests"
+  ],
+  "stack": "React",
+  "live": "https://irtaza-splitly.vercel.app",
+  "image": "docs/card.webp"
+}

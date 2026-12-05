@@ -327,6 +327,8 @@ export default function App() {
 
       <footer className="foot">
         Works offline · data stays on your device · by <a href="https://irtaza-portfolio.vercel.app/">Irtaza Nadeem</a>
+        <br />
+        Need an app built? <a href="https://irtaza-portfolio.vercel.app/#contact">Let's talk →</a>
       </footer>
     </div>
   );
